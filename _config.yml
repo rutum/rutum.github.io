@@ -1,10 +1,10 @@
 # site settings
 
 title: Rutu Mulkar
-description: ""
+description: "Rutu Mulkar is a Principal Applied Scientist at Amazon working on NLP, machine learning, and large language models."
 taglong: lifelong student, in pursuit of knowledge
 # tagshort: Jekyll theme
-# url: https://cvless.netlify.app
+url: "https://rutumulkar.com"
 baseurl: ""
 # permalink: pretty
 # repo: https://github.com/username/username.github.io
@@ -21,6 +21,9 @@ photo: /assets/photo.jpg
 exclude:
   - LICENSE
   - README.md
+  - Gemfile
+  - Gemfile.lock
+  - docker-compose.yml
 
 plugins:
   - jekyll-feed
