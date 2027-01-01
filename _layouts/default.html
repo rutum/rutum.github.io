@@ -5,9 +5,11 @@
 
 <body>
 
-  {% if page.layout == "home" %}{% include particles-home.html %}{% endif %}
   {% if page.title == "404" %}{% include particles-404.html %}{% endif %}
 
+  {% if page.layout == "home" %}
+  {{ content }}
+  {% else %}
   <div class="container">
     <div class="row justify-content-center">
       <div class="col col-sm-10 col-md-8 col-lg-6">
@@ -15,11 +17,12 @@
       </div>
     </div>
   </div>
+  {% endif %}
   <script src="{{ '/assets/js/bootstrap.min.js' | relative_url }}"></script>
   {% if page.title != "404" %}
   <script src="{{ '/assets/js/darkmode.js' | relative_url }}"></script>
   {% endif %}
-  {% if page.layout == "home" or page.title == "404" %}
+  {% if page.title == "404" %}
   <script src="{{ '/assets/js/particles.min.js' | relative_url }}"></script>
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
   {% endif %}
