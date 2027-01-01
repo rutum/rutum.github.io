@@ -2,10 +2,54 @@
 layout: default
 ---
 
-<article id="home">
-  {% include toggler.html %}
-  <main>
-    {{ content }}
-  </main>
-  {% include footer.html %}
-</article>
+<div id="home" class="h27">
+  <div class="h27-bg" aria-hidden="true"></div>
+  <div class="h27-toggle">{% include toggler.html %}</div>
+
+  <div class="h27-shell">
+    <aside class="h27-side">
+      <div class="h27-photo r" style="--d:0">
+        <img src="{{ site.photo }}" alt="Portrait of {{ site.author.name }}" width="320" height="320">
+      </div>
+      <h1 class="h27-name r" style="--d:1">{{ site.title }}</h1>
+      <p class="h27-role r" style="--d:2">Principal Applied Scientist, Amazon</p>
+      <p class="h27-tag r" style="--d:3">{{ site.taglong }}</p>
+      <ul class="h27-social r" style="--d:4" aria-label="Profiles">
+        <li><a href="https://www.linkedin.com/in/rutu-mulkar/">LinkedIn</a></li>
+        <li><a href="https://github.com/rutum">GitHub</a></li>
+        <li><a href="https://twitter.com/rutumulkar">X</a></li>
+        <li><a href="https://stackoverflow.com/users/3735880/batgirl">Stack Overflow</a></li>
+        <li><a href="mailto:{{ site.author.email }}">Email</a></li>
+      </ul>
+    </aside>
+
+    <main id="scroll" class="h27-main">
+      <div class="h27-bio r" style="--d:2">
+        {{ content }}
+      </div>
+
+      <nav class="h27-cards r" style="--d:5" aria-label="Writing and projects">
+        <a class="h27-card" href="https://rutumulkar.com/ml-notes">
+          <span class="h27-num">01</span>
+          <span class="h27-card-title">ML and NLP notes</span>
+          <span class="h27-path">/ml-notes</span>
+          <span class="h27-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="h27-card" href="https://rutumulkar.com/bookproject">
+          <span class="h27-num">02</span>
+          <span class="h27-card-title">Book summaries</span>
+          <span class="h27-path">/bookproject</span>
+          <span class="h27-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+        <a class="h27-card" href="https://rutumulkar.com/yoga">
+          <span class="h27-num">03</span>
+          <span class="h27-card-title">Yoga</span>
+          <span class="h27-path">/yoga</span>
+          <span class="h27-arrow" aria-hidden="true">&#8599;</span>
+        </a>
+      </nav>
+
+      {% include footer.html %}
+    </main>
+  </div>
+</div>
