@@ -27,5 +27,37 @@
   <link rel="manifest" href="{{ '/assets/site.webmanifest' | relative_url }}">
   <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="{{ 'atom.xml' | relative_url }}">
 
+  {% if page.layout == "home" %}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://rutumulkar.com/#person",
+    "name": "Rutu Mulkar",
+    "alternateName": ["Rutu Mulkar-Mehta"],
+    "url": "https://rutumulkar.com/",
+    "image": "https://rutumulkar.com/assets/photo.jpg",
+    "jobTitle": "Principal Applied Scientist",
+    "worksFor": { "@type": "Organization", "name": "Amazon" },
+    "description": "Principal Applied Scientist at Amazon working on natural language processing, machine learning, and large language models. Founder of Ticary Solutions and Hunchera.",
+    "knowsAbout": ["Natural language processing", "Machine learning", "Large language models", "Computational linguistics", "Temporal reasoning", "Causality in text"],
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "University of Southern California" }
+    ],
+    "affiliation": [
+      { "@type": "Organization", "name": "Ticary Solutions" },
+      { "@type": "Organization", "name": "Hunchera" }
+    ],
+    "sameAs": [
+      "https://scholar.google.com/citations?user=FQVPVc4AAAAJ",
+      "https://www.linkedin.com/in/rutu-mulkar/",
+      "https://github.com/rutum",
+      "https://rutum.substack.com/",
+      "https://twitter.com/rutumulkar",
+      "https://stackoverflow.com/users/3735880/batgirl"
+    ]
+  }
+  </script>
+  {% endif %}
   {% seo title=false %}
 </head>
