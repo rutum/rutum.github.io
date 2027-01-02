@@ -11,7 +11,7 @@ description: Rutu Mulkar is a Principal Applied Scientist at Amazon working on N
 
 I am a Principal Applied Scientist at Amazon, working on natural language processing (NLP), machine learning, and large language models.
 
-Before Amazon, I founded two NLP companies, Ticary Solutions and Hunchera. One had a successful exit, and the other, a generative AI company, received grant funding through Y Combinator (YC). I also ran the Seattle NLP meetup, growing it to over 1,000 members before closing it during the COVID-19 pandemic.
+Before Amazon, I founded two NLP companies, Ticary Solutions and Hunchera. One had a successful exit, and the other, a generative AI company, received grant funding through Y Combinator (YC). I also ran the Natural Language Processing Meetup in Seattle from 2014 to 2022, growing it to over 1,000 members before closing it during the COVID-19 pandemic.
 
 I earned my Ph.D. in NLP at the University of Southern California (USC), where I contributed to IBM Watson, the system that defeated human champions at Jeopardy! (<a href="https://www.prnewswire.com/news-releases/ibm-announces-eight-universities-contributing-to-the-watson-computing-systems-development-115892914.html">news story</a>). I started as a computer engineer, completed my master's and doctorate in computer science at <a href="https://www.usc.edu">USC</a>, and was a postdoctoral research fellow in biomedical informatics at the <a href="https://www.ucsd.edu">University of California, San Diego (UCSD)</a>.
 
