@@ -5,9 +5,8 @@
 
 <body>
 
-  {% if page.title == "404" %}{% include particles-404.html %}{% endif %}
 
-  {% if page.layout == "home" %}
+  {% if page.layout == "home" or page.title == "404" %}
   {{ content }}
   {% else %}
   <div class="container">
@@ -21,10 +20,6 @@
   <script src="{{ '/assets/js/bootstrap.min.js' | relative_url }}"></script>
   {% if page.title != "404" %}
   <script src="{{ '/assets/js/darkmode.js' | relative_url }}"></script>
-  {% endif %}
-  {% if page.title == "404" %}
-  <script src="{{ '/assets/js/particles.min.js' | relative_url }}"></script>
-  <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
   {% endif %}
 </body>
 
