@@ -15,7 +15,14 @@ author:
   name: Rutu Mulkar
   email: me@rutumulkar.com
 photo: /assets/photo.jpg
-image: /assets/photo.jpg
+image:
+  path: /assets/share.png
+  width: 1200
+  height: 630
+  alt: "Rutu Mulkar, Principal Applied Scientist at Amazon"
+
+twitter:
+  card: summary_large_image
 
 # build settings
 
