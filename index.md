@@ -1,6 +1,11 @@
 ---
 layout: home
 title: Rutu Mulkar
+image:
+  path: /assets/share.png
+  width: 1200
+  height: 630
+  alt: "Rutu Mulkar, Principal Applied Scientist at Amazon"
 description: Rutu Mulkar is a Principal Applied Scientist at Amazon working on NLP, machine learning, and large language models, and a two time startup founder.
 ---
 
