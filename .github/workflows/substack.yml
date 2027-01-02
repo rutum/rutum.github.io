@@ -1,8 +1,9 @@
 name: Refresh Substack posts
 
 on:
-  schedule:
-    - cron: "17 13 * * 1"
+  # Schedule paused: Substack returns 403 to GitHub-hosted runners (Cloudflare bot block).
+  # schedule:
+  #   - cron: "17 13 * * 1"
   workflow_dispatch:
 
 permissions:
