@@ -1,0 +1,14 @@
+# Rutu Mulkar
+
+> Principal Applied Scientist at Amazon working on natural language processing (NLP), machine learning, and large language models. Founder of two NLP companies, Ticary Solutions and Hunchera. Ph.D. in NLP from the University of Southern California (USC), where Rutu contributed to IBM Watson.
+
+## Profiles
+- [Website](https://rutumulkar.com/): Bio and selected publications
+- [Google Scholar](https://scholar.google.com/citations?user=FQVPVc4AAAAJ): Publications
+- [Substack](https://rutum.substack.com/): Writing
+- [LinkedIn](https://www.linkedin.com/in/rutu-mulkar/)
+- [GitHub](https://github.com/rutum)
+
+## Writing
+- [ML and NLP notes](https://rutumulkar.com/ml-notes)
+- [Book summaries](https://rutumulkar.com/bookproject)
