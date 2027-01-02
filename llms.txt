@@ -8,6 +8,7 @@
 - [Substack](https://rutum.substack.com/): First Principles, a journal of AI concepts explained simply
 - [LinkedIn](https://www.linkedin.com/in/rutu-mulkar/)
 - [GitHub](https://github.com/rutum)
+- [Yoga library](https://rutumulkar.com/yoga/): Yoga pose library and sequence builder
 
 ## Archive
 - [ML and NLP notes](https://rutumulkar.com/ml-notes)
