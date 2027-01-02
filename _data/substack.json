@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Amazing Agentic Architectures",
+    "url": "https://rutum.substack.com/p/amazing-agentic-architectures",
+    "date": "June 2026",
+    "subtitle": "Commit to These Before You Pick a Framework"
+  },
+  {
+    "title": "Backpropagation: Passing the Blame",
+    "url": "https://rutum.substack.com/p/backpropagation-passing-the-blame",
+    "date": "May 2026",
+    "subtitle": "How hidden layers learn when they don’t have the answer"
+  },
+  {
+    "title": "How Neural Networks Learn: Loss Functions & Gradient Descent",
+    "url": "https://rutum.substack.com/p/how-neural-networks-learn-loss-functions",
+    "date": "May 2026",
+    "subtitle": "Teaching a network to stop being confidently wrong"
+  },
+  {
+    "title": "The Unit",
+    "url": "https://rutum.substack.com/p/the-unit",
+    "date": "May 2026",
+    "subtitle": "The building block behind every neural network"
+  },
+  {
+    "title": "The Foundations of AI Compute",
+    "url": "https://rutum.substack.com/p/the-foundations-of-ai-compute",
+    "date": "May 2026",
+    "subtitle": "How matrix multiplication drives the cost of training"
+  }
+]
