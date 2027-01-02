@@ -18,7 +18,9 @@
   </div>
   {% endif %}
   <script src="{{ '/assets/js/bootstrap.min.js' | relative_url }}"></script>
-  {% if page.title != "404" %}
+  {% if page.layout == "home" %}
+  <script src="{{ '/assets/js/theme27.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
+  {% elsif page.title != "404" %}
   <script src="{{ '/assets/js/darkmode.js' | relative_url }}"></script>
   {% endif %}
 </body>
