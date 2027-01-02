@@ -9,6 +9,6 @@
 - [LinkedIn](https://www.linkedin.com/in/rutu-mulkar/)
 - [GitHub](https://github.com/rutum)
 
-## Writing
+## Archive
 - [ML and NLP notes](https://rutumulkar.com/ml-notes)
 - [Book summaries](https://rutumulkar.com/bookproject)
