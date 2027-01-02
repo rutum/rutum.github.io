@@ -4,11 +4,11 @@
 
 ## Profiles
 - [Website](https://rutumulkar.com/): Bio and selected publications
-- [Google Scholar](https://scholar.google.com/citations?user=FQVPVc4AAAAJ): Publications
-- [Substack](https://rutum.substack.com/): Writing
+- [Google Scholar](https://scholar.google.com/citations?user=Ic1IQ7YAAAAJ): Publications
+- [Substack](https://rutum.substack.com/): First Principles, a journal of AI concepts explained simply
 - [LinkedIn](https://www.linkedin.com/in/rutu-mulkar/)
 - [GitHub](https://github.com/rutum)
 
-## Writing
+## Archive
 - [ML and NLP notes](https://rutumulkar.com/ml-notes)
 - [Book summaries](https://rutumulkar.com/bookproject)
