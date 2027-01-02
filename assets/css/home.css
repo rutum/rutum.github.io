@@ -195,3 +195,5 @@ html[data-theme="light"], html[data-theme="light"] body { background: #f5f6fb; c
 .h27-pubs-list li::before { content: counter(pub, decimal-leading-zero); position: absolute; left: 0; top: .95rem; font-family: "JetBrains Mono", ui-monospace, monospace; font-size: .8rem; color: var(--accent2); }
 .h27-pub-title { display: block; color: var(--ink); font-family: "Fraunces", Georgia, serif; font-size: 1.1rem; }
 .h27-pub-venue { display: block; margin-top: .15rem; color: var(--mute); font-size: .85rem; }
+.h27-pub-title a { color: inherit; text-decoration: none; border-bottom: 0; transition: color .25s; }
+.h27-pub-title a:hover, .h27-pub-title a:focus-visible { color: var(--accent2); border-bottom: 0; }
